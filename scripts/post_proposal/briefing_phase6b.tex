@@ -1,0 +1,63 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,top=15mm,bottom=15mm]{geometry}
+\usepackage{fontspec,graphicx,xcolor,booktabs}
+\setmainfont{FiraSans-Regular.otf}[BoldFont=FiraSans-SemiBold.otf]
+\newfontfamily\display{LibertinusSerif-Semibold.otf}
+\definecolor{ink}{HTML}{132E42}
+\definecolor{grey}{HTML}{415B6D}
+\definecolor{teal}{HTML}{00776F}
+\definecolor{rulegrey}{HTML}{C5D8DE}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\raggedright
+\newcommand{\banner}[1]{{\color{teal}\bfseries\fontsize{9}{11}\selectfont
+PARTIAL MIGRATION\quad / \quad PHASE 6B \hfill #1}\par
+\vspace{3pt}{\color{rulegrey}\rule{\linewidth}{0.7pt}}\par\vspace{9pt}}
+\newcommand{\headline}[1]{{\display\fontsize{26}{28}\selectfont #1\par}\vspace{7pt}}
+\newcommand{\lead}[1]{{\color{grey}\fontsize{12}{16}\selectfont #1\par}\vspace{10pt}}
+\newcommand{\sub}[1]{\par\vspace{9pt}{\color{teal}\bfseries\fontsize{12}{14}\selectfont #1\par}\vspace{3pt}}
+\newcommand{\foot}[2]{\vfill{\color{rulegrey}\rule{\linewidth}{0.7pt}}\par\vspace{4pt}
+{\fontsize{9}{12}\selectfont\color{grey}#1\par\vspace{5pt}
+\bfseries Supplement to formal v1\quad / \quad 20 December 2026\hfill #2\quad / \quad 2\par}}
+\begin{document}
+\color{ink}
+\fontsize{10.8}{14.2}\selectfont
+\banner{01 \quad FOLD ASSIGNMENT}
+\headline{Skylark gains persisted across most splits.\\The original 20\% estimates were high.}
+\lead{With one record per bird, sex and size reduced mean squared probability error by 13.38\% on the original split. Across 100 new splits of the same 78 skylarks, the mean reduction was 9.24\%. The model beat training prevalence 96 times.}
+\textbf{Brier skill for the combined logistic model}\hfill{\color{grey}\small Positive values favor the model}\par
+\vspace{2pt}
+\includegraphics[width=\linewidth,trim=1.3cm 2.7cm 1.3cm 4.28cm,clip]{figures/01_split_sensitivity.pdf}\par
+{\fontsize{9.3}{12}\selectfont\color{grey}\textbf{A} uses the earliest eligible complete adult record per bird. \textbf{B} uses all eligible adult years with equal weight per bird. The lines show variation across partitions of the same sample. They are not confidence intervals.\par}
+\sub{How unusual was the original split?}
+The original 20\% skylark results were at the 99th percentile in A and the 95th in B. The 25\% rule gave smaller mean gains of 4.70\% and 5.46\%. All 106 shared bird-years kept the same label. The 25\% sample added 14 birds. Changes in eligibility and fold composition both matter.
+\sub{What changed for the other studies?}
+The Red Kite model performed close to prevalence, with positive skill in 55 splits in A and 45 in B. For American Kestrels, the original small losses became small mean gains across splits. Both mean gains were below 1\%.
+\sub{What was held fixed?}
+We kept the original samples, predictors, models and weights. Each new three-fold split held out entire birds. Within every training fold we refitted the models and recalculated migrant prevalence. We pooled the held-out predictions once per repetition. The original split stayed separate.
+\foot{These supplementary checks followed review of v1. Brier skill is one minus model Brier score divided by baseline Brier score. The same birds recur across splits, so the 100 repetitions give no independent replication.}{1}
+\newpage
+\banner{02 \quad CLASSIFICATION AT 0.5}
+\headline{The model classified 55 of 78 skylarks\\correctly, including 17 of 33 migrants.}
+\lead{Under the 20\% rule, the original model correctly classified ten more birds than the baseline. It also missed 16 migrants and seven residents. The class counts show what the overall accuracy of 70.5\% leaves out.}
+\textbf{Original held-out predictions, one record per bird}\hfill{\color{grey}\small Analysis A}\par
+\vspace{3pt}
+\includegraphics[width=\linewidth,trim=1.3cm 2.55cm 1.3cm 4.37cm,clip]{figures/03_confusion_matrices.pdf}\par
+{\fontsize{9.3}{12}\selectfont\color{grey}Rows show the study labels. Columns show the predicted class. Percentages use each row as the denominator. Both the combined model and the training prevalence baseline predict Migrant at a probability of 0.5 or higher.\par}
+\sub{How did accuracy change across the 100 new splits?}
+{\small\renewcommand{\arraystretch}{1.14}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{Study, Analysis A} & \multicolumn{2}{c}{\textbf{Accuracy}} & \multicolumn{2}{c@{}}{\textbf{Balanced accuracy}}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+& Original & Repeat mean & Original & Repeat mean\\
+\midrule
+REPEATEDTABLE
+\bottomrule
+\end{tabular*}\par}
+\vspace{5pt}
+Balanced accuracy gives equal weight to migrant and resident recall. The baseline predicted one class throughout and scored 50\% on this measure. Both skylark samples exceeded that baseline in all 100 repetitions in A and B.
+\sub{Why show both classes?}
+The model classified every Red Kite as Migrant on the original split. It identified no residents despite 66.7\% accuracy. In kestrels it correctly identified only 11 of 125 migrants.
+\foot{These are retrospective estimates for the observed study labels. The kites have tracking-based labels. Kestrels and skylarks have isotope assignments. The two skylark samples overlap. The cutoff was fixed without tuning.}{2}
+\end{document}

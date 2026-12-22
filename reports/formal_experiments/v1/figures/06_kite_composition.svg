@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 225.792 412.128 
+L 824.832 412.128 
+L 824.832 152.928 
+L 225.792 152.928 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 225.792 412.128 
+L 225.792 152.928 
+" clip-path="url(#p4edddbaa29)" style="fill: none; stroke: #dde6ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425d70" x="225.792" y="430.246125" transform="rotate(-0 225.792 430.246125)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 345.6 412.128 
+L 345.6 152.928 
+" clip-path="url(#p4edddbaa29)" style="fill: none; stroke: #dde6ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425d70" x="345.6" y="430.246125" transform="rotate(-0 345.6 430.246125)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 465.408 412.128 
+L 465.408 152.928 
+" clip-path="url(#p4edddbaa29)" style="fill: none; stroke: #dde6ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425d70" x="465.408" y="430.246125" transform="rotate(-0 465.408 430.246125)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 585.216 412.128 
+L 585.216 152.928 
+" clip-path="url(#p4edddbaa29)" style="fill: none; stroke: #dde6ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425d70" x="585.216" y="430.246125" transform="rotate(-0 585.216 430.246125)">60%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 705.024 412.128 
+L 705.024 152.928 
+" clip-path="url(#p4edddbaa29)" style="fill: none; stroke: #dde6ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425d70" x="705.024" y="430.246125" transform="rotate(-0 705.024 430.246125)">80%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 824.832 412.128 
+L 824.832 152.928 
+" clip-path="url(#p4edddbaa29)" style="fill: none; stroke: #dde6ec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425d70" x="824.832" y="430.246125" transform="rotate(-0 824.832 430.246125)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142d43" x="216.792" y="194.515634" transform="rotate(-0 216.792 194.515634)">A   First eligible</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142d43" x="216.792" y="256.22992" transform="rotate(-0 216.792 256.22992)">Later records only</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142d43" x="216.792" y="317.944205" transform="rotate(-0 216.792 317.944205)">B   Equal per bird</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142d43" x="216.792" y="379.658491" transform="rotate(-0 216.792 379.658491)">B   Equal per record</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 225.792 174.836571 
+L 625.152 174.836571 
+L 625.152 205.076571 
+L 225.792 205.076571 
+z
+" clip-path="url(#p4edddbaa29)" style="fill: #2257a0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 225.792 236.550857 
+L 396.468201 236.550857 
+L 396.468201 266.790857 
+L 225.792 266.790857 
+z
+" clip-path="url(#p4edddbaa29)" style="fill: #2257a0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 225.792 298.265143 
+L 564.970667 298.265143 
+L 564.970667 328.505143 
+L 225.792 328.505143 
+z
+" clip-path="url(#p4edddbaa29)" style="fill: #00776f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 225.792 359.979429 
+L 511.128602 359.979429 
+L 511.128602 390.219429 
+L 225.792 390.219429 
+z
+" clip-path="url(#p4edddbaa29)" style="fill: #b94a13"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 225.792 282.528 
+L 824.832 282.528 
+" clip-path="url(#p4edddbaa29)" style="fill: none; stroke: #dde6ec; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d43" x="635.93472" y="193.267821" transform="rotate(-0 635.93472 193.267821)">66.7%    120 / 180</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d43" x="407.250921" y="254.982107" transform="rotate(-0 407.250921 254.982107)">28.5%    51 / 179</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d43" x="575.753387" y="316.696393" transform="rotate(-0 575.753387 316.696393)">56.6%    180 bird means</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d43" x="521.911322" y="378.410679" transform="rotate(-0 521.911322 378.410679)">47.6%    171 / 359</text>
+   </g>
+  </g>
+  <g id="line2d_18">
+   <path d="M 46.08 462.9312 
+L 875.52 462.9312 
+" style="fill: none; stroke: #dde6ec; stroke-width: 1.5; stroke-linecap: square"/>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776f" x="46.08" y="37.8432" transform="rotate(-0 46.08 37.8432)">PARTIAL MIGRATION    /    06      •      RETROSPECTIVE CLASSIFICATION</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d43" x="46.08" y="79.8336" transform="rotate(-0 46.08 79.8336)">Later Red Kite records contain a smaller migrant share</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425d70" x="46.08" y="107.8272" transform="rotate(-0 46.08 107.8272)">Observed adult labels. Of 180 birds, 109 contribute later records and 36 have both labels across eligible years.</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425d70" x="46.08" y="491.4432" transform="rotate(-0 46.08 491.4432)">Share classified as migrant. Differences reflect both observed label histories and unequal follow-up. No mechanism is inferred.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4edddbaa29">
+   <rect x="225.792" y="152.928" width="599.04" height="259.2"/>
+  </clipPath>
+ </defs>
+</svg>

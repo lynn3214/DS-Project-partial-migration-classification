@@ -1,0 +1,42 @@
+{
+  "commit": "fatal: not a git repository (or any of the parent directories): .git",
+  "environment": {
+    "matplotlib": "3.10.5",
+    "numpy": "2.2.6",
+    "openpyxl": "3.1.5",
+    "pandas": "2.3.1",
+    "pytest": "8.4.2",
+    "python": "3.10.18",
+    "scikit-learn": "1.7.1",
+    "scipy": "1.15.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "files": {
+    "data/raw/American Kestrel/Localdata_pub.xlsx": "702e538113bcf4e0247fdb538e49da15b9a2488c2f7ed53ce33102d2f9b8cfe2",
+    "data/raw/American Kestrel/README.md": "45786c4e11533c4b60489a00705610ed313156aaa0c2c894ee28fcbe1e4360cb",
+    "data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx": "6c30ffbebcd16bb8ecf0239b90978de57be66f56d1b553197b40d1ce37d835ee",
+    "data/raw/Red Kite/README.csv": "a33260b242d3ddc6bebee2d6b36414d02f7937d6117271d38c9779ff00eb3567",
+    "data/raw/Red Kite/data.csv": "1b770c075a9b2dd8a856a285fca5a0e5566be13d1955d7fc86d476cc502befc7",
+    "reports/formal_experiments/v1/decisions.md": "8ecdd2de4ba782e4117ed447bc1017ea55107c8629a60ac74f77f70b606eccfa",
+    "reports/formal_experiments/v1/frozen/config.json": "d3b29a7e0f190c64f87a6250fb62a75c83ed7e21c387f6696ab7d6d6df969c3b",
+    "reports/formal_experiments/v1/frozen/flow.csv": "c39735104aecb7e8f43123a82dfdeeaec703f1267f874d00e8de24e513f95a71",
+    "reports/formal_experiments/v1/frozen/folds.csv": "751e24d7ea896459dcadc45ee62f31f50cd3a05ce4d0a5cbea554f7a5c4ae4bf",
+    "reports/formal_experiments/v1/frozen/kite_annual.csv": "6dae11e324ba94b95eeeaf524dc6661a8077588ae9a53cdd5625b3aec9e9019f",
+    "reports/formal_experiments/v1/frozen/kite_histories.csv": "bfe4150759b0e71bdc608099c1f47d29c50c0f19d5d6c6f7dabe200ba91ac0c8",
+    "reports/formal_experiments/v1/frozen/kite_sequence.csv": "d4a36432cc7f8e3e96f98dde722dd2319cf5be5a4a1feca82b34ae45e57fc62f",
+    "reports/formal_experiments/v1/frozen/samples.csv": "d7f768a16a67d539e2a988cbaf50661282323cf01c60fae837e532bcd6f8708d",
+    "reports/formal_experiments/v1/frozen/summary.csv": "19cbda024efac9454d30d4495759747a04aa16bfc166837ed56ff65c19b7e026",
+    "reports/formal_experiments/v1/frozen/training_weights.csv": "a2c7415813d5bed7ae65c3e143befe3c707ce6adbe99ba3fee17470c39b5450f",
+    "reports/formal_experiments/v1/preflight.md": "8029655a468b773c2d8ac998ba345e6e3c7740a0b8b2c64f3d1ce9d2b9afc815",
+    "reports/post_proposal/evaluation_protocol_v1.md": "944107aa1c1a9a91e4e0f33ec60a20dd96b1a936d9d0b29dc39fba98ecf2ec3f",
+    "scripts/post_proposal/evaluation/pipeline.py": "2ecdc5b8ec50c66ed5bbb801bbe587fc97bb56eb12d051bfebd5683565eaa91c",
+    "scripts/post_proposal/formal.py": "085b80ce79bfebcff86edff167e4f67b195e49624b508adff88bdf419129f51f",
+    "scripts/post_proposal/phase4b_helpers.py": "57503d29e4e898e1b542a23a7cc94c2506159c7997b56e980936237d6791a985",
+    "tests/post_proposal/test_candidate_builders.py": "119c1f09d237a384444d2e166f0b508c6d575da81b982eb5ffb1ddc8a45557a4",
+    "tests/post_proposal/test_formal.py": "4ce70ad0af8543f0f30a36315154836298aa7729a5c77c08eb779c7657d4f301",
+    "tests/post_proposal/test_pipeline.py": "db7a5d5b44d7984dd7e02443f358f2e8ef3f0071a7cac40655b3eaba5c680348"
+  },
+  "frozen_utc": "2026-12-19T03:43:40.904654+00:00",
+  "status": "fatal: not a git repository (or any of the parent directories): .git",
+  "version": "v1"
+}

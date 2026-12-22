@@ -1,0 +1,4 @@
+candidate,raw_eligible_records,binary_records,excluded_uncertain,birds,migrant,resident,repeated_birds,missing_sex,missing_size,split_status
+Kestrel,381,354,27,329,139,215,23,0,19,conditional
+Skylark20,186,107,79,78,51,56,20,0,1,conditional
+Skylark25,186,121,65,92,57,64,20,0,1,conditional

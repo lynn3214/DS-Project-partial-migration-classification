@@ -1,0 +1,13 @@
+dataset,rule,label,n
+Kestrel,all_raw_records,Resident,225
+Kestrel,all_raw_records,Migrant,139
+Kestrel,all_raw_records,Undetermined,27
+Kestrel,earliest_raw_record_per_id_NOT_ADULT_FILTERED,Resident,208
+Kestrel,earliest_raw_record_per_id_NOT_ADULT_FILTERED,Migrant,127
+Kestrel,earliest_raw_record_per_id_NOT_ADULT_FILTERED,Undetermined,26
+Skylark,all_raw_records,unknown,79
+Skylark,all_raw_records,resident,56
+Skylark,all_raw_records,migrant,51
+Skylark,earliest_raw_record_per_id_NOT_ADULT_FILTERED,unknown,58
+Skylark,earliest_raw_record_per_id_NOT_ADULT_FILTERED,resident,43
+Skylark,earliest_raw_record_per_id_NOT_ADULT_FILTERED,migrant,28

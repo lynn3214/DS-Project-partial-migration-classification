@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="972pt" height="590.4pt" viewBox="0 0 972 590.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 590.4 
+L 972 590.4 
+L 972 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 119.404671 168.591804 
+L 218.263473 168.591804 
+L 218.263473 217.921046 
+L 119.404671 217.921046 
+z
+" clip-path="url(#p6b54b28c67)" style="fill: #00776f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 222.861557 168.591804 
+L 321.720359 168.591804 
+L 321.720359 217.921046 
+L 222.861557 217.921046 
+z
+" clip-path="url(#p6b54b28c67)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 119.404671 220.661559 
+L 218.263473 220.661559 
+L 218.263473 269.990801 
+L 119.404671 269.990801 
+z
+" clip-path="url(#p6b54b28c67)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 222.861557 220.661559 
+L 321.720359 220.661559 
+L 321.720359 269.990801 
+L 222.861557 269.990801 
+z
+" clip-path="url(#p6b54b28c67)" style="fill: #00776f"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e42" x="92.965689" y="142.830978" transform="rotate(-0 92.965689 142.830978)">Red Kite   ·   180 birds</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="167.684551" y="163.110777" transform="rotate(-0 167.684551 163.110777)">Predict Migrant</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="114.806587" y="196.153769" transform="rotate(-0 114.806587 196.153769)">Migrant</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="271.141437" y="163.110777" transform="rotate(-0 271.141437 163.110777)">Predict Resident</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="114.806587" y="248.223524" transform="rotate(-0 114.806587 248.223524)">Resident</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="168.834072" y="191.094193" transform="rotate(-0 168.834072 191.094193)">120</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="168.834072" y="208.239622" transform="rotate(-0 168.834072 208.239622)">100.0%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="272.290958" y="191.094193" transform="rotate(-0 272.290958 191.094193)">0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="272.290958" y="208.239622" transform="rotate(-0 272.290958 208.239622)">0.0%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="168.834072" y="243.163948" transform="rotate(-0 168.834072 243.163948)">60</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="168.834072" y="260.309377" transform="rotate(-0 168.834072 260.309377)">100.0%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="272.290958" y="243.163948" transform="rotate(-0 272.290958 243.163948)">0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="272.290958" y="260.309377" transform="rotate(-0 272.290958 260.309377)">0.0%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="341.262216" y="183.390577" transform="rotate(-0 341.262216 183.390577)">Accuracy</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="341.262216" y="205.314684" transform="rotate(-0 341.262216 205.314684)">66.7%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="341.262216" y="234.912229" transform="rotate(-0 341.262216 234.912229)">Balanced accuracy</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="341.262216" y="256.836337" transform="rotate(-0 341.262216 256.836337)">50.0%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="92.965689" y="288.07819" transform="rotate(-0 92.965689 288.07819)">Baseline   66.7% accuracy   /   50.0% balanced accuracy</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 585.964671 168.591804 
+L 684.823473 168.591804 
+L 684.823473 217.921046 
+L 585.964671 217.921046 
+z
+" clip-path="url(#p4410b5195a)" style="fill: #00776f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 689.421557 168.591804 
+L 788.280359 168.591804 
+L 788.280359 217.921046 
+L 689.421557 217.921046 
+z
+" clip-path="url(#p4410b5195a)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 585.964671 220.661559 
+L 684.823473 220.661559 
+L 684.823473 269.990801 
+L 585.964671 269.990801 
+z
+" clip-path="url(#p4410b5195a)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 689.421557 220.661559 
+L 788.280359 220.661559 
+L 788.280359 269.990801 
+L 689.421557 269.990801 
+z
+" clip-path="url(#p4410b5195a)" style="fill: #00776f"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 13.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e42" x="559.525689" y="142.830978" transform="rotate(-0 559.525689 142.830978)">American Kestrel   ·   315 birds</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="634.244551" y="163.110777" transform="rotate(-0 634.244551 163.110777)">Predict Migrant</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="581.366587" y="196.153769" transform="rotate(-0 581.366587 196.153769)">Migrant</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="737.701437" y="163.110777" transform="rotate(-0 737.701437 163.110777)">Predict Resident</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="581.366587" y="248.223524" transform="rotate(-0 581.366587 248.223524)">Resident</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="635.394072" y="191.094193" transform="rotate(-0 635.394072 191.094193)">11</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="635.394072" y="208.239622" transform="rotate(-0 635.394072 208.239622)">8.8%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="738.850958" y="191.094193" transform="rotate(-0 738.850958 191.094193)">114</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="738.850958" y="208.239622" transform="rotate(-0 738.850958 208.239622)">91.2%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="635.394072" y="243.163948" transform="rotate(-0 635.394072 243.163948)">9</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="635.394072" y="260.309377" transform="rotate(-0 635.394072 260.309377)">4.7%</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="738.850958" y="243.163948" transform="rotate(-0 738.850958 243.163948)">181</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="738.850958" y="260.309377" transform="rotate(-0 738.850958 260.309377)">95.3%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="807.822216" y="183.390577" transform="rotate(-0 807.822216 183.390577)">Accuracy</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="807.822216" y="205.314684" transform="rotate(-0 807.822216 205.314684)">61.0%</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="807.822216" y="234.912229" transform="rotate(-0 807.822216 234.912229)">Balanced accuracy</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="807.822216" y="256.836337" transform="rotate(-0 807.822216 256.836337)">52.0%</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="559.525689" y="288.07819" transform="rotate(-0 559.525689 288.07819)">Baseline   60.3% accuracy   /   50.0% balanced accuracy</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_10">
+    <path d="M 119.404671 371.689404 
+L 218.263473 371.689404 
+L 218.263473 421.018646 
+L 119.404671 421.018646 
+z
+" clip-path="url(#pd0eb0d2df8)" style="fill: #00776f"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 222.861557 371.689404 
+L 321.720359 371.689404 
+L 321.720359 421.018646 
+L 222.861557 421.018646 
+z
+" clip-path="url(#pd0eb0d2df8)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 119.404671 423.759159 
+L 218.263473 423.759159 
+L 218.263473 473.088401 
+L 119.404671 473.088401 
+z
+" clip-path="url(#pd0eb0d2df8)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 222.861557 423.759159 
+L 321.720359 423.759159 
+L 321.720359 473.088401 
+L 222.861557 473.088401 
+z
+" clip-path="url(#pd0eb0d2df8)" style="fill: #00776f"/>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 13.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e42" x="92.965689" y="345.928578" transform="rotate(-0 92.965689 345.928578)">Skylark 20%   ·   78 birds</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="167.684551" y="366.208377" transform="rotate(-0 167.684551 366.208377)">Predict Migrant</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="114.806587" y="399.251369" transform="rotate(-0 114.806587 399.251369)">Migrant</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="271.141437" y="366.208377" transform="rotate(-0 271.141437 366.208377)">Predict Resident</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="114.806587" y="451.321124" transform="rotate(-0 114.806587 451.321124)">Resident</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="168.834072" y="394.191793" transform="rotate(-0 168.834072 394.191793)">17</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="168.834072" y="411.337222" transform="rotate(-0 168.834072 411.337222)">51.5%</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="272.290958" y="394.191793" transform="rotate(-0 272.290958 394.191793)">16</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="272.290958" y="411.337222" transform="rotate(-0 272.290958 411.337222)">48.5%</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="168.834072" y="446.261548" transform="rotate(-0 168.834072 446.261548)">7</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="168.834072" y="463.406977" transform="rotate(-0 168.834072 463.406977)">15.6%</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="272.290958" y="446.261548" transform="rotate(-0 272.290958 446.261548)">38</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="272.290958" y="463.406977" transform="rotate(-0 272.290958 463.406977)">84.4%</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="341.262216" y="386.488177" transform="rotate(-0 341.262216 386.488177)">Accuracy</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="341.262216" y="408.412284" transform="rotate(-0 341.262216 408.412284)">70.5%</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="341.262216" y="438.009829" transform="rotate(-0 341.262216 438.009829)">Balanced accuracy</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="341.262216" y="459.933937" transform="rotate(-0 341.262216 459.933937)">68.0%</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="92.965689" y="491.17579" transform="rotate(-0 92.965689 491.17579)">Baseline   57.7% accuracy   /   50.0% balanced accuracy</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_14">
+    <path d="M 585.964671 371.689404 
+L 684.823473 371.689404 
+L 684.823473 421.018646 
+L 585.964671 421.018646 
+z
+" clip-path="url(#pc7658f6efb)" style="fill: #00776f"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 689.421557 371.689404 
+L 788.280359 371.689404 
+L 788.280359 421.018646 
+L 689.421557 421.018646 
+z
+" clip-path="url(#pc7658f6efb)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 585.964671 423.759159 
+L 684.823473 423.759159 
+L 684.823473 473.088401 
+L 585.964671 473.088401 
+z
+" clip-path="url(#pc7658f6efb)" style="fill: #e7eef2"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 689.421557 423.759159 
+L 788.280359 423.759159 
+L 788.280359 473.088401 
+L 689.421557 473.088401 
+z
+" clip-path="url(#pc7658f6efb)" style="fill: #00776f"/>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 13.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e42" x="559.525689" y="345.928578" transform="rotate(-0 559.525689 345.928578)">Skylark 25%   ·   92 birds</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="634.244551" y="366.208377" transform="rotate(-0 634.244551 366.208377)">Predict Migrant</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="581.366587" y="399.251369" transform="rotate(-0 581.366587 399.251369)">Migrant</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="737.701437" y="366.208377" transform="rotate(-0 737.701437 366.208377)">Predict Resident</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #132e42" x="581.366587" y="451.321124" transform="rotate(-0 581.366587 451.321124)">Resident</text>
+   </g>
+   <g id="text_60">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="635.394072" y="394.191793" transform="rotate(-0 635.394072 394.191793)">14</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="635.394072" y="411.337222" transform="rotate(-0 635.394072 411.337222)">35.9%</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="738.850958" y="394.191793" transform="rotate(-0 738.850958 394.191793)">25</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="738.850958" y="411.337222" transform="rotate(-0 738.850958 411.337222)">64.1%</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e42" x="635.394072" y="446.261548" transform="rotate(-0 635.394072 446.261548)">11</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #425e72" x="635.394072" y="463.406977" transform="rotate(-0 635.394072 463.406977)">20.8%</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="738.850958" y="446.261548" transform="rotate(-0 738.850958 446.261548)">42</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="738.850958" y="463.406977" transform="rotate(-0 738.850958 463.406977)">79.2%</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="807.822216" y="386.488177" transform="rotate(-0 807.822216 386.488177)">Accuracy</text>
+   </g>
+   <g id="text_69">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="807.822216" y="408.412284" transform="rotate(-0 807.822216 408.412284)">60.9%</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="807.822216" y="438.009829" transform="rotate(-0 807.822216 438.009829)">Balanced accuracy</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #215799" x="807.822216" y="459.933937" transform="rotate(-0 807.822216 459.933937)">57.6%</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="559.525689" y="491.17579" transform="rotate(-0 559.525689 491.17579)">Baseline   57.6% accuracy   /   50.0% balanced accuracy</text>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 40.824 531.36 
+L 931.176 531.36 
+" style="fill: none; stroke: #dbe6ea; stroke-width: 1.5; stroke-linecap: square"/>
+  </g>
+  <g id="text_73">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00776f" x="40.824" y="35.424" transform="rotate(-0 40.824 35.424)">PARTIAL MIGRATION     /     SUPPLEMENT 03      •      SEX AND STRUCTURAL SIZE</text>
+  </g>
+  <g id="text_74">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e42" x="40.824" y="76.752" transform="rotate(-0 40.824 76.752)">Which birds did the combined model classify correctly?</text>
+  </g>
+  <g id="text_75">
+   <text style="font-size: 12.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="40.824" y="108.6336" transform="rotate(-0 40.824 108.6336)">Original v1 split, Analysis A. Each cell shows a bird count and the percentage within its observed class. The diagonal holds correct decisions.</text>
+  </g>
+  <g id="text_76">
+   <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #425e72" x="40.824" y="563.832" transform="rotate(-0 40.824 563.832)">Rows show observed study labels. Columns show predicted status at 0.5. The two skylark rules share birds and describe one study system.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6b54b28c67">
+   <rect x="82.62" y="126.936" width="383.94" height="183.6144"/>
+  </clipPath>
+  <clipPath id="p4410b5195a">
+   <rect x="549.18" y="126.936" width="383.94" height="183.6144"/>
+  </clipPath>
+  <clipPath id="pd0eb0d2df8">
+   <rect x="82.62" y="330.0336" width="383.94" height="183.6144"/>
+  </clipPath>
+  <clipPath id="pc7658f6efb">
+   <rect x="549.18" y="330.0336" width="383.94" height="183.6144"/>
+  </clipPath>
+ </defs>
+</svg>

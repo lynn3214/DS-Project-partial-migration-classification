@@ -1,0 +1,39 @@
+system,rule,stage,excluded,remaining,birds,migrant,resident
+RedKite,adult_alive,source slots,0,2286,381,508,218
+RedKite,adult_alive,adult study scope,1562,724,328,171,188
+RedKite,adult_alive,season,0,724,328,171,188
+RedKite,adult_alive,invalid ID or year,0,724,328,171,188
+RedKite,adult_alive,dead known phenotype,8,716,327,171,188
+RedKite,adult_alive,dead unknown phenotype,17,699,326,171,188
+RedKite,adult_alive,missing state,340,359,180,171,188
+RedKite,adult_alive,invalid sex,0,359,180,171,188
+RedKite,adult_alive,invalid size,0,359,180,171,188
+RedKite,adult_alive,duplicate conflicts,0,359,180,171,188
+RedKite,adult_alive,later eligible years removed for A,179,180,180,120,60
+Kestrel,adult_spring,source slots,0,391,361,139,225
+Kestrel,adult_spring,adult study scope,0,391,361,139,225
+Kestrel,adult_spring,season,10,381,354,139,215
+Kestrel,adult_spring,invalid ID or year,0,381,354,139,215
+Kestrel,adult_spring,uncertain assignment,27,354,329,139,215
+Kestrel,adult_spring,invalid sex,0,354,329,139,215
+Kestrel,adult_spring,invalid size,19,335,315,134,201
+Kestrel,adult_spring,duplicate conflicts,0,335,315,134,201
+Kestrel,adult_spring,later eligible years removed for A,20,315,315,125,190
+Skylark,rule20,source slots,0,186,129,51,56
+Skylark,rule20,adult study scope,0,186,129,51,56
+Skylark,rule20,season,0,186,129,51,56
+Skylark,rule20,invalid ID or year,0,186,129,51,56
+Skylark,rule20,uncertain assignment,79,107,78,51,56
+Skylark,rule20,invalid sex,0,107,78,51,56
+Skylark,rule20,invalid size,1,106,78,51,55
+Skylark,rule20,duplicate conflicts,0,106,78,51,55
+Skylark,rule20,later eligible years removed for A,28,78,78,33,45
+Skylark,rule25,source slots,0,186,129,57,64
+Skylark,rule25,adult study scope,0,186,129,57,64
+Skylark,rule25,season,0,186,129,57,64
+Skylark,rule25,invalid ID or year,0,186,129,57,64
+Skylark,rule25,uncertain assignment,65,121,92,57,64
+Skylark,rule25,invalid sex,0,121,92,57,64
+Skylark,rule25,invalid size,1,120,92,57,63
+Skylark,rule25,duplicate conflicts,0,120,92,57,63
+Skylark,rule25,later eligible years removed for A,28,92,92,39,53

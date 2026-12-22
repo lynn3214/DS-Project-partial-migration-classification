@@ -1,0 +1,48 @@
+{
+  "bootstrap_seed": 205,
+  "draws": 2000,
+  "folds": 3,
+  "forest": {
+    "bootstrap": true,
+    "class_weight": null,
+    "max_depth": 3,
+    "max_features": 1.0,
+    "min_samples_leaf": 5,
+    "min_samples_split": 10,
+    "n_estimators": 500,
+    "n_jobs": 1,
+    "random_state": 204
+  },
+  "logistic": {
+    "C": 1.0,
+    "class_weight": null,
+    "fit_intercept": true,
+    "max_iter": 2000,
+    "penalty": "l2",
+    "random_state": 204,
+    "solver": "lbfgs",
+    "tol": 1e-08
+  },
+  "metrics": [
+    "BS",
+    "baseline BS minus BS",
+    "1 - BS / baseline BS",
+    "LR-Both BS minus RF BS"
+  ],
+  "models": [
+    "Prevalence",
+    "LR-Sex",
+    "LR-Size",
+    "LR-Both",
+    "RF"
+  ],
+  "positive": "Migrant",
+  "quantiles": [
+    0.025,
+    0.975
+  ],
+  "repetitions": 1,
+  "scoring": "bird mean, also record mean for B",
+  "seed": 204,
+  "training": "inverse frequency, normalized to mean one per train set"
+}

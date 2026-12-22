@@ -1,0 +1,9 @@
+system,rule,analysis,records,birds,migrant,resident,repeated,changed
+RedKite,adult_alive,A,180,180,120,60,0,0
+RedKite,adult_alive,B,359,180,171,188,109,36
+Kestrel,adult_spring,A,315,315,125,190,0,0
+Kestrel,adult_spring,B,335,315,134,201,18,4
+Skylark,rule20,A,78,78,33,45,0,0
+Skylark,rule20,B,106,78,51,55,20,9
+Skylark,rule25,A,92,92,39,53,0,0
+Skylark,rule25,B,120,92,57,63,20,9

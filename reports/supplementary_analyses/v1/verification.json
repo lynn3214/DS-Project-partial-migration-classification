@@ -1,0 +1,52 @@
+{
+  "absolute_tolerance": 1e-12,
+  "counts": {
+    "reference_oof": 7925,
+    "repeated_oof": 792500,
+    "repeated_splits": 2400
+  },
+  "distinct_partitions_including_reference": {
+    "adult_alive": 101,
+    "adult_spring": 101,
+    "rule20": 101,
+    "rule25": 101
+  },
+  "files": {
+    "reports/supplementary_analyses/v1/classification_metrics/v1_confusion.csv": "8173c2da32dca031f7e6d57ff85c6da80d26cf8b700c6cc86fab7fb567477934",
+    "reports/supplementary_analyses/v1/classification_metrics/v1_scores.csv": "828a6d966767b31b3b0f29cfe3939143934f0d6905d33e2c90a67a6af545be36",
+    "reports/supplementary_analyses/v1/repeated_cv/iterations.csv": "3dd2558db5b5a3e94ed81a1fa63e7153e05537668d554606bedf89bdb71c39c2",
+    "reports/supplementary_analyses/v1/repeated_cv/run.json": "e64dc17cf5688a48ce09efaebad1d69fb09035a22ac7117d217bc5cc397779d5",
+    "reports/supplementary_analyses/v1/repeated_cv/scores.csv": "27d4abc664d89110928983939b91085a251170f15c303e825ca1aa62aa867656",
+    "reports/supplementary_analyses/v1/replay_check.json": "7ea5bf5ef0cb579f0f6f23f27d48977ef9afb92b7cec652ad07a4d78782aa817",
+    "reports/supplementary_analyses/v1/supplement_manifest.json": "5dedb96a55123496b0f87b02a119ebf4c10f5e0bce90c5c22163e9e664150a46",
+    "reports/supplementary_analyses/v1/tables/01_bss.csv": "9822a6f41fb2c8167df5752daca0a72da8e7bc3fb810bc179b0b6d8d1179054e",
+    "reports/supplementary_analyses/v1/tables/02_accuracy.csv": "42696c896c6a86370d94455b9fea982aeef44c8683ad39d3db79c1d63d23813a",
+    "reports/supplementary_analyses/v1/tables/03_balanced_accuracy.csv": "86158bb0ebebdfd5d85fd1d20f7a65253bf80094564925b339738bea1fa74518",
+    "reports/supplementary_analyses/v1/tables/04_migrant_recall.csv": "1d1ba510459823980276b7eaeb31f8aefc0a030fc7acae7a8985d83a0ab5d4ec",
+    "reports/supplementary_analyses/v1/tables/05_resident_recall.csv": "8b53315bc7be692b892d0e6b6d559748c8f0461d290073a2c757c7076cc4e954",
+    "reports/supplementary_analyses/v1/tables/06_delta_accuracy.csv": "769f29b64b976aa2f9d5226c445604e8971956ec3e573e7c4617dcf767ae30fa",
+    "reports/supplementary_analyses/v1/tables/07_delta_balanced_accuracy.csv": "bb89fd08f29eeb432f773b1d3758d7d7f080d56fd0c5a28e421125f1a894b125",
+    "reports/supplementary_analyses/v1/tables/08_rf_gain.csv": "f9062d35025cb8048d45558801ed22c0395f1766704822a7af9d5110294bf772",
+    "reports/supplementary_analyses/v1/tables/split_sensitivity.csv": "a4e69c32e6c1b8c6ba0ad7d64dad3c4f5a6a4b104f42f41086ec4caf11bbc219",
+    "scripts/post_proposal/phase6b_score.py": "d4ecf1b38bd79ab991f6faa7facf7f0238f0ba22c4fd0c8aefcce20640092639",
+    "scripts/post_proposal/verify_phase6b.py": "c1768d90b4898448a9b41c43662c5b28cbff0448d85661d73ae9f3210dbcdd30",
+    "tests/post_proposal/test_phase6b.py": "37e84bb7b9b533948ab8acd371cc79377a45e96f3a502d587d5278f3fb64d02b"
+  },
+  "max_abs_difference": {
+    "evaluation_weights": 0.0,
+    "prevalence": 4.440892098500626e-16,
+    "reference_metrics": 2.8362728832220796e-15,
+    "repeated_metrics": 7.195632978351796e-15,
+    "summaries": 1.4210854715202004e-14
+  },
+  "metric_rows": 6060,
+  "replay": {
+    "checkpoint": "1e45e823f661aed4335b22d345a8e2ebd25e3c2a153e5ca787da2e1b3000b4d6",
+    "iterations_match": true,
+    "max_abs_difference": 0.0,
+    "probabilities": 7925,
+    "seed": 1001
+  },
+  "status": "PASS",
+  "summaries": 552
+}

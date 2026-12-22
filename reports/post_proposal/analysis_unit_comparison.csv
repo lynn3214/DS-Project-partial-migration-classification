@@ -1,0 +1,7 @@
+dataset,records,birds,birds_repeated,repeated_records,birds_with_label_variation
+American Kestrel,391,361,26,56,8
+Eurasian Skylark,186,129,41,98,20
+Kestrel all_raw_records,391,361,0,0,not_applicable
+Kestrel earliest_raw_record_per_id_NOT_ADULT_FILTERED,361,361,0,0,not_applicable
+Skylark all_raw_records,186,129,0,0,not_applicable
+Skylark earliest_raw_record_per_id_NOT_ADULT_FILTERED,129,129,0,0,not_applicable

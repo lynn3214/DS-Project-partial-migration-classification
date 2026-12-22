@@ -1,0 +1,36 @@
+{
+  "absolute_error": {
+    "fold": 3.191891195797325e-16,
+    "pooled": 2.8796409701214998e-15
+  },
+  "files": {
+    "reports/formal_experiments/v1/freeze_manifest.json": "6e5630dafc18f7fb23e68dd11fe09ef6169c7afad8376acb289b097bba1026bd",
+    "reports/formal_experiments/v1/independent_metrics.csv": "3cbf93cd310c60d23a34e25365863724f562203d5342cc8e380fb836213a8c3b",
+    "reports/formal_experiments/v1/replay/fold_metrics.csv": "89690288c9c145f9289b22c1acbb29488e898bd7bc23c7e15da41ad1e6366854",
+    "reports/formal_experiments/v1/replay/iterations.csv": "cdd45a08228fc865f329a8e11cd7acacdc079936c777f539ef6acccd702d7144",
+    "reports/formal_experiments/v1/replay/oof.csv": "4bba7b54fbe47318555ef90e5b4e9837d330011cbb58393df320817666c5548a",
+    "reports/formal_experiments/v1/replay/pooled.csv": "6dde3979f10b86cdbcf788ff3741e8dc48c50d09b72f5ede8160b06a57ea1730",
+    "reports/formal_experiments/v1/replay/run.json": "a8f2b3b92bec6674101f0557495b2309dc68ae45d9f30d00149eecde52d571ae",
+    "reports/formal_experiments/v1/run/fold_metrics.csv": "89690288c9c145f9289b22c1acbb29488e898bd7bc23c7e15da41ad1e6366854",
+    "reports/formal_experiments/v1/run/iterations.csv": "cdd45a08228fc865f329a8e11cd7acacdc079936c777f539ef6acccd702d7144",
+    "reports/formal_experiments/v1/run/oof.csv": "4bba7b54fbe47318555ef90e5b4e9837d330011cbb58393df320817666c5548a",
+    "reports/formal_experiments/v1/run/pooled.csv": "6dde3979f10b86cdbcf788ff3741e8dc48c50d09b72f5ede8160b06a57ea1730",
+    "reports/formal_experiments/v1/run/run.json": "3c39ba0185929eee7c436fbe5adedc141727a7865aa46c45aaa2153f5b9542f4",
+    "reports/formal_experiments/v1/tables/01_samples.csv": "b5654f8d008bdda0c4ef50a5c89e942514858f46742cb5ae543cc3bfb1fd4ba3",
+    "reports/formal_experiments/v1/tables/02_A.csv": "e8d54f1b0cf3323ab8a0c884bb35690e2cf48bdea17752ccfa33d77f92b5b67c",
+    "reports/formal_experiments/v1/tables/03_B_bird.csv": "83e50783ae4e7137381d589cdc4db34d4b944989c8762366c7058cfe6f049a0f",
+    "reports/formal_experiments/v1/tables/04_B_record.csv": "4f13b357264aa9311d24cb7f9b89fe19f7d3a80955a844b74f3e8088ec4bf66e",
+    "reports/formal_experiments/v1/tables/05_skylark.csv": "8619e7289e9d13a270f62c2c80d103c280b2d07c499759b0611ab22f552aa8d6",
+    "reports/formal_experiments/v1/tables/06_rf.csv": "7a1099df4dd2bab20bfd4ba14b51feacecf3255c9a8809b8ee9ed7ce18a6e205",
+    "reports/formal_experiments/v1/tables/07_verification.csv": "f15316fc0c53a438ddf319cdcb84ae55794a22c4f1131bea1fe54de4332ec158",
+    "scripts/post_proposal/verify_v1.py": "4dc268bf206e4fc335c9b8ad23410b762573aca1adc1be90d7b1e3c4a177a93c"
+  },
+  "replay": {
+    "fold_metrics": 0.0,
+    "iterations": 0.0,
+    "oof": 0.0,
+    "pooled": 0.0
+  },
+  "status": "PASS",
+  "tolerance": 1e-12
+}

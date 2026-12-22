@@ -1,0 +1,17 @@
+check,count,max_abs_difference,status
+Frozen SHA-256 values and both run logs,23,,PASS
+"Raw source keys, labels and predictors for B",920,0.0,PASS
+Earliest eligible A rows and inherited folds,665,,PASS
+Sample counts and sequential flow totals,8,,PASS
+"Grouped folds, class minima and zero overlap",24,,PASS
+"OOF identity, matching labels, weights and bounds",7925,,PASS
+Normalized training weights,3170,,PASS
+Weighted training prevalence,24,2.7755575615628914e-16,PASS
+Logistic fits below iteration limit,72,,PASS
+"Fold BS, delta, BSS and RF comparison",180,3.191891195797325e-16,PASS
+Pooled metrics and 2000-draw paired percentile limits,60,2.8796409701214998e-15,PASS
+Defined BSS replicates across model and weight rows,120000,,PASS
+Clean replay iterations,24,0.0,PASS
+Clean replay oof,7925,0.0,PASS
+Clean replay fold_metrics,180,0.0,PASS
+Clean replay pooled,60,0.0,PASS

@@ -1,0 +1,166 @@
+dataset,source_file,sheet_table,row_count,column_count,field,dtype,nonmissing_count,missing_count,missing_percent,unit_meaning,evidence_status
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,band,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,date,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,LabID,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Year,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,SeasonSampled,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,BoxID,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Location,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Resident.,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Sex,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,newOrRecap,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,BirdMass,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,WingLength,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Age,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,DuplicateCount,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,DateWashed,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,DateEquilibrated,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,DateEncapsulated,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,SampleMass,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,dO,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Notes,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,dD,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,R1,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,R2,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,strategy,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,R1..LOOCV.,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,R2..LOOCV.,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,AssignedStrategy,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Size,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,READ ME,1,29,Anomaly,object,1,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Unnamed: 0,int64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,X,int64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,band,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,date,datetime64[ns],391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,LabID,object,253,138,35.294,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Year,int64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,SeasonSampled,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,BoxID,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Location,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Resident.,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Sex,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,newOrRecap,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,BirdMass,float64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,WingLength,float64,370,21,5.371,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Age,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,DuplicateCount,int64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,DateWashed,datetime64[ns],175,216,55.243,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,DateEquilibrated,datetime64[ns],175,216,55.243,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,DateEncapsulated,datetime64[ns],175,216,55.243,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,SampleMass,float64,234,157,40.153,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,dO,float64,258,133,34.015,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Notes,object,43,348,89.003,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,dD,float64,389,2,0.512,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,R1,int64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,R2,int64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,strategy,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,R1..LOOCV.,float64,389,2,0.512,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,R2..LOOCV.,float64,389,2,0.512,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,AssignedStrategy,object,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Size,float64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+American Kestrel,data/raw/American Kestrel/Localdata_pub.xlsx,Localdata_pub,391,31,Anomaly,float64,391,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,ring,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,date,datetime64[ns],186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,corr dD non-ex H,float64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,year,int64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,repeated(unknown included),object,98,88,47.312,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,repeated,object,49,137,73.656,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,part,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,leg,object,184,2,1.075,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,total lenght,float64,183,3,1.613,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,segment lenght,float64,185,1,0.538,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,pice,float64,182,4,2.151,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,no Pieces,float64,182,4,2.151,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,mean length from skin,float64,73,113,60.753,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,sex,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,Recapture,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,JD,int64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,julian_day2,int64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,area,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,sampletype,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,total lenght calculated,float64,73,113,60.753,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,assignment_20,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,assignment_25,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,BM,float64,183,3,1.613,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,Wing,float64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,Tarsus_short,float64,185,1,0.538,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,agg,float64,178,8,4.301,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,lysis,float64,178,8,4.301,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,hp,float64,177,9,4.839,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,nestlings,float64,184,2,1.075,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,fledglings,float64,158,28,15.054,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,recruits,float64,152,34,18.28,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,age_ringed,object,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,Year_ringed,int64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,age when sampled,int64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,age accurancy(1=exact),int64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,survived to next year,float64,159,27,14.516,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,raw data all post winter,186,37,(minimum)age,int64,186,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,ring,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,leftleg,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,rightleg,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,recapture prewinter,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,sex,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,pre/post,int64,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,Date,datetime64[ns],52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,year,int64,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,winter,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,JD,int64,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,isotope sampling,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,assignment_20,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,stage,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,BM,float64,51,1,1.923,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,Wing,int64,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,Tarsus_short,float64,51,1,1.923,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,agg,float64,51,1,1.923,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,lysis,float64,51,1,1.923,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,hp,float64,50,2,3.846,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,nestlings,int64,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,fledglings,float64,48,4,7.692,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,recruits,float64,43,9,17.308,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,recruits.p.n.,float64,43,9,17.308,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,recruits.p.f.,float64,41,11,21.154,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,survived to next year,float64,48,4,7.692,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,age_ringed,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,Year_ringed,int64,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,age,int64,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,birds with pre-winter data,52,29,mimumum/exact age,object,52,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,Year,int64,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,Nest-No,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,area,int64,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,Pair,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,no fledged chicks,int64,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,cleaned fledged chicks,float64,14,3,17.647,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,M-ring_M,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,assignment_20_M,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,left_M,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,right_M,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,M-ring_F,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,assignment_20_F,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,left_F,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Eurasian Skylark,data/raw/Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx,assortative mating,17,14,right_F,object,17,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,state15,float64,0,381,100.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,state16,float64,41,340,89.239,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,state17,float64,144,237,62.205,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,state18,float64,245,136,35.696,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,state19,float64,239,142,37.27,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,state20,float64,212,169,44.357,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,age15,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,age16,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,age17,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,age18,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,age19,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,age20,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,sex,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,size,float64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,f,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,d,int64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,int15,float64,41,340,89.239,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,int16,float64,164,217,56.955,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,int17,float64,309,72,18.898,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,int18,float64,365,16,4.199,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,int19,float64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/data.csv,csv sep=';',381,22,int20,float64,381,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/predvalssize.csv,csv sep=';',100,3,centred,float64,100,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/predvalssize.csv,csv sep=';',100,3,uncenteredf,float64,100,0,0.0,,FILE-VERIFIED; semantics require documentation
+Red Kite,data/raw/Red Kite/predvalssize.csv,csv sep=';',100,3,uncenteredm,float64,100,0,0.0,,FILE-VERIFIED; semantics require documentation

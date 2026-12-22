@@ -1,0 +1,46 @@
+# External source files and local data
+/data/*
+!/data/raw/
+/data/raw/*
+!/data/raw/.gitkeep
+
+# Local workspaces, secrets and build products
+.DS_Store
+.env
+.env.*
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.pem
+*.key
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.zip
+*.npz
+
+# Share only the aggregate briefing from the local collaborator packages.
+/deliverables/*
+!/deliverables/kseniia_results_review_v1/
+/deliverables/kseniia_results_review_v1/*
+!/deliverables/kseniia_results_review_v1/Experimental_Results_Briefing.pdf
+
+# Early samples, identifiers and transition histories
+/reports/post_proposal/*_conditional_*.csv
+/reports/post_proposal/*_internal.csv
+/reports/post_proposal/internal_*.csv
+/reports/post_proposal/repeated_observations.csv
+/reports/post_proposal/kestrel_fold_diagnostics.csv
+/reports/post_proposal/phase4a/*_bird_year.csv
+/reports/post_proposal/phase4a/*_one_bird.csv
+
+# Individual records, assignments, weights and probabilities
+/reports/formal_experiments/*/frozen/samples.csv
+/reports/formal_experiments/*/frozen/training_weights.csv
+/reports/formal_experiments/*/*/oof.csv
+/reports/supplementary_analyses/*/repeated_cv/assignments.csv*
+/reports/supplementary_analyses/*/repeated_cv/internal/
+/reports/supplementary_analyses/*/README_FOR_*.md

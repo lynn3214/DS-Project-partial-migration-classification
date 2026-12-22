@@ -1,0 +1,9 @@
+dataset,rule,unit,records,birds,migrant,resident,repeated_birds,sha256
+RedKite,adult_alive,bird_year,359,180,171,188,109,1b770c075a9b2dd8a856a285fca5a0e5566be13d1955d7fc86d476cc502befc7
+RedKite,adult_alive,one_bird,180,180,120,60,0,1b770c075a9b2dd8a856a285fca5a0e5566be13d1955d7fc86d476cc502befc7
+Kestrel,adult_spring,bird_year,335,315,134,201,18,702e538113bcf4e0247fdb538e49da15b9a2488c2f7ed53ce33102d2f9b8cfe2
+Kestrel,adult_spring,one_bird,315,315,125,190,0,702e538113bcf4e0247fdb538e49da15b9a2488c2f7ed53ce33102d2f9b8cfe2
+Skylark,rule20,bird_year,106,78,51,55,20,6c30ffbebcd16bb8ecf0239b90978de57be66f56d1b553197b40d1ce37d835ee
+Skylark,rule20,one_bird,78,78,33,45,0,6c30ffbebcd16bb8ecf0239b90978de57be66f56d1b553197b40d1ce37d835ee
+Skylark,rule25,bird_year,120,92,57,63,20,6c30ffbebcd16bb8ecf0239b90978de57be66f56d1b553197b40d1ce37d835ee
+Skylark,rule25,one_bird,92,92,39,53,0,6c30ffbebcd16bb8ecf0239b90978de57be66f56d1b553197b40d1ce37d835ee

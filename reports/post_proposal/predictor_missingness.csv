@@ -1,0 +1,20 @@
+dataset,field,records,missing,missing_pct
+Red Kite,state15,381,381,100.0
+Red Kite,state16,381,340,89.24
+Red Kite,state17,381,237,62.2
+Red Kite,state18,381,136,35.7
+Red Kite,state19,381,142,37.27
+Red Kite,state20,381,169,44.36
+Red Kite,sex,381,0,0.0
+Red Kite,size,381,0,0.0
+American Kestrel,Sex,391,0,0.0
+American Kestrel,BirdMass,391,0,0.0
+American Kestrel,WingLength,391,21,5.37
+American Kestrel,AssignedStrategy,391,0,0.0
+American Kestrel,Size,391,0,0.0
+Eurasian Skylark,sex,186,0,0.0
+Eurasian Skylark,assignment_20,186,0,0.0
+Eurasian Skylark,assignment_25,186,0,0.0
+Eurasian Skylark,BM,186,3,1.61
+Eurasian Skylark,Wing,186,0,0.0
+Eurasian Skylark,Tarsus_short,186,1,0.54

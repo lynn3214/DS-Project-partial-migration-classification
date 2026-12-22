@@ -1,0 +1,53 @@
+dataset,field,value,n
+Red Kite,state15,nan,381
+Red Kite,state16,nan,340
+Red Kite,state16,1.0,22
+Red Kite,state16,5.0,13
+Red Kite,state16,3.0,5
+Red Kite,state16,2.0,1
+Red Kite,state17,nan,237
+Red Kite,state17,1.0,91
+Red Kite,state17,2.0,21
+Red Kite,state17,3.0,18
+Red Kite,state17,5.0,13
+Red Kite,state17,4.0,1
+Red Kite,state18,1.0,153
+Red Kite,state18,nan,136
+Red Kite,state18,2.0,35
+Red Kite,state18,5.0,30
+Red Kite,state18,3.0,25
+Red Kite,state18,4.0,2
+Red Kite,state19,nan,142
+Red Kite,state19,1.0,139
+Red Kite,state19,2.0,72
+Red Kite,state19,3.0,14
+Red Kite,state19,5.0,13
+Red Kite,state19,4.0,1
+Red Kite,state20,nan,169
+Red Kite,state20,1.0,103
+Red Kite,state20,2.0,89
+Red Kite,state20,5.0,14
+Red Kite,state20,3.0,6
+American Kestrel,AssignedStrategy,Resident,225
+American Kestrel,AssignedStrategy,Migrant,139
+American Kestrel,AssignedStrategy,Undetermined,27
+American Kestrel,strategy,Unknown,366
+American Kestrel,strategy,Resident,25
+American Kestrel,Resident.,UNK,305
+American Kestrel,Resident.,Spring,61
+American Kestrel,Resident.,Breed,25
+Eurasian Skylark,assignment_20,unknown,79
+Eurasian Skylark,assignment_20,resident,56
+Eurasian Skylark,assignment_20,migrant,51
+Eurasian Skylark,assignment_25,unknown,65
+Eurasian Skylark,assignment_25,resident,64
+Eurasian Skylark,assignment_25,migrant,57
+Skylark cross-tab 20x25,assignment_20 x assignment_25,migrant x migrant,51
+Skylark cross-tab 20x25,assignment_20 x assignment_25,migrant x resident,0
+Skylark cross-tab 20x25,assignment_20 x assignment_25,migrant x unknown,0
+Skylark cross-tab 20x25,assignment_20 x assignment_25,resident x migrant,0
+Skylark cross-tab 20x25,assignment_20 x assignment_25,resident x resident,56
+Skylark cross-tab 20x25,assignment_20 x assignment_25,resident x unknown,0
+Skylark cross-tab 20x25,assignment_20 x assignment_25,unknown x migrant,6
+Skylark cross-tab 20x25,assignment_20 x assignment_25,unknown x resident,8
+Skylark cross-tab 20x25,assignment_20 x assignment_25,unknown x unknown,65

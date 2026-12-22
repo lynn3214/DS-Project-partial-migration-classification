@@ -1,0 +1,4 @@
+dataset,unit,stage,n
+Skylark,all_adult_candidates,included,120
+Skylark,all_adult_candidates,uncertain_label,65
+Skylark,all_adult_candidates,missing_or_invalid_size,1

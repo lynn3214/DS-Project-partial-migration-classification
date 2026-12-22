@@ -1,0 +1,4 @@
+dataset,records,distinct_id_values,id_column,label_column
+Red Kite,381,not_available,NO_ID,state15-state20
+American Kestrel,391,361,band,AssignedStrategy
+Eurasian Skylark,186,129,ring,assignment_20/25
