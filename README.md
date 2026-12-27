@@ -1,96 +1,115 @@
-# How reliably do sex and size identify partial migration?
+# How Reliable Are Trait-Based Predictions of Partial Migration?
 
-UCAS Data Science Capstone · Xinhui and Kseniia
+**A Comparative Study Across Three Bird Systems**<br>
+UCAS Data Science Capstone · Fall 2026 · Xinhui Jin and Kseniia Mamushkina
 
-We asked whether sex and structural size improve the classification of migration status for birds held out of training. We compared each model with the migrant proportion in its training fold, separately within three studies. The target is a recorded winter status. These data support retrospective comparisons within the study samples.
+[Key findings](#key-findings) · [Quick verification](#quick-verification) · [Full reproduction](docs/REPRODUCIBILITY.md) · [Data card](docs/DATA_CARD.md) · [Model card](docs/MODEL_CARD.md) · [Contributions](docs/CONTRIBUTIONS.md) · [AI use](docs/AI_USE.md)
 
-**The largest improvement occurred in Eurasian Skylarks under the 20% assignment rule.** With one eligible observation per bird, the combined logistic model reduced squared probability error by 13.38% on the original split. It beat the baseline on 96 of 100 additional splits, with a mean reduction of 9.24%. The original estimate was near the upper end of the split distribution.
+## Overview
 
-[Formal results](reports/formal_experiments/v1/results.md) · [Primary PDF](deliverables/kseniia_results_review_v1/Experimental_Results_Briefing.pdf) · [Supplementary results](reports/supplementary_analyses/v1/supplementary_results.md) · [Two-page supplement](reports/supplementary_analyses/v1/Phase_6B_Briefing.pdf)
+In partially migratory populations, some birds migrate for the winter while others remain resident. Previous studies have linked migration strategy to individual traits such as sex and body size. These traits are relatively easy to record during routine fieldwork, whereas determining migration status often requires tracking or stable isotope analysis. How reliably can these traits predict whether an individual bird migrates or remains resident?
 
-## Study design and results
+Sex and structural body size added little predictive information in Red Kites and American Kestrels. In Eurasian Skylarks, the gain was larger and varied with the rule used to assign migration status. Across the three studies, the evidence gives little support for relying on these traits alone to identify individual migrants.
 
-The [frozen v1 protocol](reports/post_proposal/evaluation_protocol_v1.md) specifies three-fold validation with disjoint bird keys. **A** uses the first eligible complete adult record for each bird. **B** uses all eligible adult years with equal total weight per bird. The models share folds and eligible cases. Sex-only, size-only and combined logistic regressions accompany a fixed random forest benchmark.
+## Research questions
 
-The table shows Brier skill scores (BSS) for the combined logistic model. BSS measures the relative reduction in mean squared probability error against training prevalence. Positive values favor the model. The final two columns give the means for the subsequent 100-partition sensitivity analysis.
+1. How much do sex and structural body size improve predictions for birds held out of training, compared with the migrant proportion in the training data?
+2. How consistent are the gains across the three study systems?
 
-| Study and assignment | Birds | Eligible bird-years | v1 A | v1 B | Repeat A | Repeat B |
+## Study design
+
+We classified recorded winter status retrospectively, fitting models separately within each study and assignment rule. The kestrel and skylark studies generally measured traits after the winter being classified. Predicting a future migration would require a separate evaluation.
+
+| Study system | Structural size | Evidence for winter status |
+|---|---|---|
+| Red Kite | Tarsus length centred by ringer and sex | GPS tracking |
+| American Kestrel | Unflattened wing chord | Known status or a stable isotope assignment |
+| Eurasian Skylark | Short tarsus length | Annual lower and upper tails of the isotope distribution |
+
+The Skylark rules use either 20% or 25% in **each** tail. The samples overlap. All 106 shared bird-years retained the same labels, and the 25% rule added 14 birds.
+
+- **Analysis A** uses the earliest eligible adult record for each bird.
+- **Analysis B** includes all eligible bird-years. Each bird contributes equal total weight in fitting and primary scoring, regardless of follow-up length.
+
+The baseline assigns all held-out records the weighted migrant proportion in the training fold. Our main comparison uses logistic regression with both traits (LR-Both). We also tested each trait alone and a fixed random forest with both traits.
+
+The [primary evaluation](reports/post_proposal/evaluation_protocol_v1.md) used one three-fold partition. All records of a bird stayed together, and models shared the same folds. We resampled birds 2,000 times with predictions held fixed to estimate conditional uncertainty. The [supplement](reports/supplementary_analyses/v1/supplementary_protocol.md) examined 100 additional partitions of the same birds and classification errors at a probability threshold of 0.5.
+
+## Key findings
+
+### Did traits reduce probability error?
+
+The Brier skill score (BSS) measures the relative reduction in mean squared probability error against training prevalence. In this table, positive values favour LR-Both. The last two columns average BSS across the 100 additional partitions, excluding the original.
+
+| Study and rule | Birds | Bird-years | Original A | Original B | Mean A | Mean B |
 |---|---:|---:|---:|---:|---:|---:|
 | Red Kite | 180 | 359 | +0.82% | −0.02% | −0.10% | −0.50% |
 | American Kestrel | 315 | 335 | −0.45% | −0.12% | +0.65% | +0.87% |
 | Eurasian Skylark 20% | 78 | 106 | +13.38% | +12.63% | +9.24% | +9.16% |
 | Eurasian Skylark 25% | 92 | 120 | +4.21% | +6.15% | +4.70% | +5.46% |
 
-![Original Brier skill and the distribution over 100 additional bird partitions](reports/supplementary_analyses/v1/figures/01_split_sensitivity.png)
+Under the 20% Skylark rule in Analysis A, LR-Both beat prevalence in 96 of 100 additional partitions. The original gain of 13.38% was near the upper end of that distribution. Its conditional 95% bootstrap interval ranged from +0.18% to +24.76%. All seven other original LR-Both intervals included zero. The repeated scores describe sensitivity to fold assignment and do not provide population confidence intervals.
 
-The formal analysis used a single partition and 2,000 paired bird-bootstrap draws with fixed predictions. The [supplementary plan](reports/supplementary_analyses/v1/supplementary_protocol.md) was specified after review of v1. It varies fold assignment and refits the models on the same birds. Its percentile ranges describe split sensitivity. The supplement also reports [accuracy, balanced accuracy and class counts](reports/supplementary_analyses/v1/figures/03_confusion_matrices.png) at a fixed probability cutoff of 0.5.
+The best predictor set varied by study. Across repeated partitions, sex alone had the highest mean BSS in Red Kites and wing chord alone in kestrels. Both traits together performed best under both Skylark rules. The fixed forest had lower mean BSS than LR-Both in all eight comparisons.
 
-### Interpretation
+[Original scores and intervals](reports/formal_experiments/v1/run/pooled.csv) · [Split sensitivity figure](reports/supplementary_analyses/v1/figures/01_split_sensitivity.png) · [All model comparisons](reports/supplementary_analyses/v1/tables/split_sensitivity.csv)
 
-- The two skylark samples overlap. All 106 shared bird-years kept the same definite label. The 25% rule added 14 birds and changed the composition of the folds.
-- Kites have tracking-based labels. Kestrels and skylarks have isotope assignments. The released kite tarsus measurement had already been centered by ringer and sex. Separation of kite identities relies on one bird per source history.
-- Sampling, measurement and outcome definitions differ across studies. The comparisons do not establish biological causes or performance in new populations. See the [review](reports/formal_experiments/v1/independent_review.md) and [limitations](reports/formal_experiments/v1/limitations.md).
+### Which birds did the model miss?
+
+On the original partition in Analysis A, LR-Both achieved **66.7% accuracy in Red Kites while missing all 60 residents**. In kestrels it identified only 11 of 125 migrants. Even in the strongest Skylark sample it missed 16 of 33 migrants.
+
+| Study and rule | Migrants identified | Residents identified | Accuracy | Balanced accuracy |
+|---|---:|---:|---:|---:|
+| Red Kite | 120/120 | 0/60 | 66.7% | 50.0% |
+| American Kestrel | 11/125 | 181/190 | 61.0% | 52.0% |
+| Eurasian Skylark 20% | 17/33 | 38/45 | 70.5% | 68.0% |
+| Eurasian Skylark 25% | 14/39 | 42/53 | 60.9% | 57.6% |
+
+Balanced accuracy gives equal weight to migrant and resident recall. [Confusion matrices](reports/supplementary_analyses/v1/figures/03_confusion_matrices.png) · [Classification scores](reports/supplementary_analyses/v1/classification_metrics/v1_scores.csv)
+
+## Interpretation and limitations
+
+Differences in predictive performance across the three study systems may reflect both species-specific biology and methodological differences, including how body size was measured and migration status was determined. Our analyses cannot establish the underlying causal mechanisms.
+
+Migration strategies may depend on factors beyond sex and body size, including age, physiological condition, food availability and winter weather. Relatively stable traits may fail to capture year-to-year changes in recorded migration status within individuals.
+
+Overall, sex and structural body size alone were insufficient for reliable individual classification across the three study systems. Biological associations between traits and migration do not necessarily translate into reliable predictions for individual birds. See the [detailed limitations](reports/formal_experiments/v1/limitations.md).
 
 ## Data sources
 
-| Study | Source dataset | Rights recorded by DataCite |
+| Study | Source dataset | Licence recorded for the source |
 |---|---|---|
-| Witczak et al. | [Sex and size shape the ontogeny of partial migration](https://doi.org/10.5281/zenodo.10479283) | [CC BY 4.0](https://api.datacite.org/dois/10.5281/zenodo.10479283) |
-| Ranck et al. | [Sex, body size, and winter weather explain migration strategies in a partial migrant population of American Kestrels](https://doi.org/10.5061/dryad.dfn2z3570) | [CC0 1.0](https://api.datacite.org/dois/10.5061/dryad.dfn2z3570) |
-| Hegemann et al. | [Causes and consequences of partial migration in a passerine bird](https://doi.org/10.5061/dryad.b5k00) | [CC0 1.0](https://api.datacite.org/dois/10.5061/dryad.b5k00) |
+| Witczak et al. (2024) | [Red Kite · Zenodo](https://doi.org/10.5281/zenodo.10479283) | [CC BY 4.0](https://api.datacite.org/dois/10.5281/zenodo.10479283) |
+| Ranck et al. (2023) | [American Kestrel · Dryad](https://doi.org/10.5061/dryad.dfn2z3570) | [CC0 1.0](https://api.datacite.org/dois/10.5061/dryad.dfn2z3570) |
+| Hegemann et al. (2015) | [Eurasian Skylark · Dryad](https://doi.org/10.5061/dryad.b5k00) | [CC0 1.0](https://api.datacite.org/dois/10.5061/dryad.b5k00) |
 
-The rights entries above refer to source datasets and were checked on 22 December 2026. We filtered observations, derived analysis units and summarized predictions. The [historical source audit](reports/source_manifest.md) records the original checksums and links to the papers. [TASK.md](TASK.md) describes the initial proposal stage. The formal protocol supersedes the early design drafts.
+We filtered records, aligned labels, constructed samples and summarised model outputs. See the [data card](docs/DATA_CARD.md) for attribution, sample definitions and handling of individual records.
 
-## Reproducibility
+## Quick verification
 
-The repository contains code, tests, verification records, figures and aggregate results. Raw downloads, individual histories, row-level weights, fold assignments, individual predictions and collaborator archives stay local. Historical manifests preserve the original paths and checksums, including references to those local files. The original experiment predates Git initialization, as recorded in its manifest.
-
-### Run the tests without research data
-
-Use Python 3.10.18 and the package versions in [requirements.txt](requirements.txt). Run from the repository root. Skip environment creation if the environment already exists.
+Run from the repository root. This route uses public aggregate tables and synthetic test cases. It requires no raw downloads.
 
 ```sh
-conda create -n nussem1 python=3.10.18 pip
-conda activate nussem1
+conda create -n migration-review python=3.10.18 pip
+conda activate migration-review
 python -m pip install -r requirements.txt
 python -m pytest -q tests/post_proposal
+python -m scripts.verify_public
 ```
 
-### Rebuild the frozen inputs locally
+Expected results include 24 passing tests and 552 matching summary rows reconstructed from 6,000 repeated scores. The verifier also checks the two results tables above. It cannot establish individual identity, rebuild the folds or validate the original field observations.
 
-Obtain the source files from the dataset links above. Match the paths and SHA-256 values in the [freeze manifest](reports/formal_experiments/v1/freeze_manifest.json). The early inventory also used the Red Kite prediction grid.
+## Full reproduction
 
-```text
-data/raw/
-  American Kestrel/Localdata_pub.xlsx
-  American Kestrel/README.md
-  Eurasian Skylark/data+Hegemann+et+al+Partial+migration.xlsx
-  Red Kite/data.csv
-  Red Kite/README.csv
-  Red Kite/predvalssize.csv
-```
+Follow the [reproduction guide](docs/REPRODUCIBILITY.md) to retrieve the five input files, check their hashes and rebuild the frozen analysis in a separate directory. The public repository omits individual records, assignments and probabilities. Some links in historical run notes refer to these local files.
 
-The commands below create a private working directory and verify the regenerated samples and training weights against the original manifest. Run them in the activated environment from a clean checkout. The source files stay in place. This step does not fit any models.
+## Repository guide
 
-```sh
-origin="$PWD"
-work=$(mktemp -d)
-formal=reports/formal_experiments/v1
-(
-  set -e
-  cd "$work"
-  ln -s "$origin/data" data
-  ln -s "$origin/scripts" scripts
-  ln -s "$origin/tests" tests
-  mkdir -p reports/post_proposal "$formal"
-  cp "$origin/reports/post_proposal/evaluation_protocol_v1.md" reports/post_proposal/
-  cp "$origin/$formal/decisions.md" "$origin/$formal/preflight.md" "$formal/"
-  python -m scripts.post_proposal.phase4a_build
-  python -c "from scripts.post_proposal.formal import prepare; prepare()"
-  cp "$origin/$formal/freeze_manifest.json" "$formal/"
-  python -c "from scripts.post_proposal.formal import guard; print(len(guard()['files']), 'frozen entries verified')"
-)
-echo "$work"
-```
+| Location | Contents |
+|---|---|
+| [scripts/post_proposal](scripts/post_proposal/) and [tests](tests/post_proposal/) | Sample construction, modelling, scoring, checks and figures |
+| [Formal v1](reports/formal_experiments/v1/results.md) | Primary results, uncertainty and [verification](reports/formal_experiments/v1/verification.md) |
+| [Supplement](reports/supplementary_analyses/v1/supplementary_results.md) | Split sensitivity, errors and [verification](reports/supplementary_analyses/v1/verification.md) |
+| [Research documentation](docs/) | Data and model cards, reproduction steps, contributions and AI disclosure |
 
-Keep this directory private. The [formal run guide](reports/formal_experiments/v1/README.md) and [supplement guide](reports/supplementary_analyses/v1/README.md) document the original runs and checks for a complete local workspace. Full prediction checks require the corresponding local artifacts. The [formal verification record](reports/formal_experiments/v1/verification.md) and [supplementary verification record](reports/supplementary_analyses/v1/verification.md) summarize the archived checks.
+[TASK.md](TASK.md) preserves the proposal stage. The [frozen protocol](reports/post_proposal/evaluation_protocol_v1.md) and the [supplementary plan](reports/supplementary_analyses/v1/supplementary_protocol.md) define the reported analyses.
